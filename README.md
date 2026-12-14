@@ -1,49 +1,27 @@
-# Halo, Saya Krisma Mochamad Muldan, S.Kom. 👋
+# Halo, saya Krisma Mochamad Muldan 👋
 
-**IT Web Developer | Full-Stack PHP & Laravel Developer | ERP & Quality Assurance**
+**Web Developer | PHP & Laravel | TypeScript | Workflow Automation**
 
-Lulusan S1 Teknik Informatika (Universitas Raharja) yang berpengalaman mengembangkan, memelihara, dan mengoptimalkan aplikasi web internal skala enterprise serta sistem operasional retail. Terbiasa menerjemahkan kebutuhan operasional bisnis menjadi fitur aplikasi yang stabil, mengelola integrasi database relasional, serta memastikan kualitas rilis melalui praktik *functional testing* yang terstruktur.
+Saya mengembangkan aplikasi web dan sistem operasional, dari backend dan integrasi database sampai antarmuka pengguna. Saya juga tertarik mengotomatisasi pekerjaan berulang dengan Python dan AI.
 
----
+## Fokus & teknologi
 
-### 🛠️ Keahlian & Teknologi Utama
+- **Backend:** PHP, Laravel, Node.js, Express, Python
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Blade
+- **Database & integrasi:** MySQL/MariaDB, Oracle, MongoDB, REST API
+- **Tools:** Git, Postman, Swagger, Bootstrap, Tailwind CSS
 
-- **Backend Development:** PHP, Laravel, REST API, Autentikasi (Session & Token), Python (Odoo), Node.js (Dasar)
-- **Frontend Development:** HTML5, CSS3, JavaScript, jQuery, Bootstrap 5, React / Next.js (Dasar)
-- **Database:** Oracle Database, MySQL / MariaDB, PostgreSQL, SQL Server (Perancangan Skema, Query Kompleks, CRUD)
-- **ERP & Dev Tools:** Odoo ERP (Kustomisasi Modul), Git, Postman, Swagger, AI-Assisted Coding & Workflow Automation
-- **Quality Assurance:** Functional Testing, Root Cause Analysis & Debugging, Penyusunan Test Case, Dokumentasi Sistem
+## Proyek pilihan
 
----
+- **[JobTracker](https://github.com/Moongoding/JobTracker)** — aplikasi self-hosted untuk mengumpulkan dan memantau lamaran kerja dari Gmail dan Telegram, dengan ekstraksi informasi berbantuan AI serta OCR untuk screenshot. Dibangun dengan Laravel dan layanan Python.
+- **[Dashboard TSM](https://github.com/Moongoding/Dashboad-TSM)** — dashboard sistem operasional retail untuk pemantauan dan pengelolaan beberapa modul toko.
+- **[ORD](https://github.com/Moongoding/ORD)** — aplikasi web untuk membantu pelaporan operasional toko.
+- **[Acara — Frontend](https://github.com/Moongoding/front-end-acara)** · **[Backend](https://github.com/Moongoding/back-end-acara)** — aplikasi acara dengan frontend Next.js/React dan backend Express/TypeScript.
+- **[LMS SIL](https://github.com/Moongoding/LMS_SIL)** — proyek Learning Management System.
 
-### 📂 Pengalaman & Proyek Terpilih
+Sebagian proyek lain di akun ini berisi aplikasi internal dan eksperimen pengembangan web.
 
-> *Catatan: Sebagian besar repository di akun ini bersifat **private** karena merupakan sistem internal perusahaan (terikat kebijakan kerahasiaan/NDA). Berikut adalah ringkasan sistem yang telah saya kerjakan:*
+## Kontak
 
-#### 1. Sistem Manajemen Absensi & Shift Operasional Toko
-- **Tech Stack:** PHP (Laravel), Oracle Database, Bootstrap 5, jQuery
-- **Deskripsi:** Pengembangan dan pemeliharaan aplikasi internal untuk pengaturan jadwal shift kerja serta validasi kehadiran karyawan di berbagai cabang retail.
-- **Kontribusi:** Perancangan skema relasi database, pembuatan fitur pengajuan/persetujuan shift, serta optimasi performa kueri saat akses bersamaan.
-
-#### 2. Sistem Monitoring Inisiatif & Pelaporan Data Skala Besar
-- **Tech Stack:** PHP (Laravel), Oracle Database, REST API
-- **Deskripsi:** Aplikasi pemantauan progres inisiatif operasional dan modul pelaporan/ekspor data bervolume besar untuk kebutuhan evaluasi manajemen.
-- **Kontribusi:** Implementasi ekspor data Excel berkapasitas besar, pembuatan filter laporan multi-parameter, serta pemeliharaan sistem di lingkungan *production*.
-
-#### 3. Dashboard TSM — Maintenance System Dan+Dan
-- **Tech Stack:** Laravel 7.30, PHP, Oracle (yajra/laravel-oci8), DataTables, Laravel Excel, Blade/Bootstrap 5/jQuery/Chart.js, Mix, PHPUnit
-- **Deskripsi:** Project Monitoring Dashboard untuk modul Building, Location, Perjalanan, Checklist perbaikan toko, Biaya Taktis, Dress Up & Renovasi, Absensi & Shift, Autentikasi.
-- **Kontribusi:**  Merancang struktur database relasional di Oracle, membangun logika bisnis backend pada Laravel (autentikasi, alur approval perjalanan/biaya taktis, manajemen shift & absensi, serta checklist perbaikan toko), mengembangkan antarmuka responsif menggunakan Blade, Bootstrap 5, jQuery, DataTables, dan Chart.js, hingga mengimplementasikan fitur ekspor laporan massal menggunakan Laravel Excel serta memastikan integrasi data antar-modul berjalan akurat..
-
-#### 4. Penjaminan Mutu (IT Quality Assurance) Sistem Retail
-- **Tech Stack:** Functional Testing, Test Case Documentation, Bug Reporting
-- **Deskripsi:** Pengujian fungsional menyeluruh pada aplikasi retail sebelum rilis ke *production*.
-- **Kontribusi:** Penyusunan dokumen *test case*, analisis akar masalah (*root cause*) temuan *bug*, dan koordinasi verifikasi perbaikan dengan tim developer.
-
----
-
-### 📫 Kontak & Tautan Profesional
-
-- **Email:** krismamuldan@gmail.com
+- **Email:** [krismamuldan@gmail.com](mailto:krismamuldan@gmail.com)
 - **LinkedIn:** [linkedin.com/in/krisma-muldan](https://www.linkedin.com/in/krisma-muldan)
-- **GitHub:** [github.com/Moongoding](https://github.com/Moongoding)
