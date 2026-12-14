@@ -30,10 +30,10 @@ Lulusan S1 Teknik Informatika (Universitas Raharja) yang berpengalaman mengemban
 - **Deskripsi:** Aplikasi pemantauan progres inisiatif operasional dan modul pelaporan/ekspor data bervolume besar untuk kebutuhan evaluasi manajemen.
 - **Kontribusi:** Implementasi ekspor data Excel berkapasitas besar, pembuatan filter laporan multi-parameter, serta pemeliharaan sistem di lingkungan *production*.
 
-#### 3. Kustomisasi Modul Odoo ERP
-- **Tech Stack:** Python, Odoo Framework, PostgreSQL, XML
-- **Deskripsi:** Proyek penyesuaian modul ERP agar selaras dengan alur kerja dan kebutuhan pencatatan operasional klien.
-- **Kontribusi:** Kustomisasi tampilan (*views*), penambahan logika bisnis pada modul, serta validasi integrasi data antar-modul.
+#### 3. Dashboard TSM — Maintenance System Dan+Dan
+- **Tech Stack:** Laravel 7.30, PHP, Oracle (yajra/laravel-oci8), DataTables, Laravel Excel, Blade/Bootstrap 5/jQuery/Chart.js, Mix, PHPUnit
+- **Deskripsi:** Project Monitoring Dashboard untuk modul Building, Location, Perjalanan, Checklist perbaikan toko, Biaya Taktis, Dress Up & Renovasi, Absensi & Shift, Autentikasi.
+- **Kontribusi:**  Merancang struktur database relasional di Oracle, membangun logika bisnis backend pada Laravel (autentikasi, alur approval perjalanan/biaya taktis, manajemen shift & absensi, serta checklist perbaikan toko), mengembangkan antarmuka responsif menggunakan Blade, Bootstrap 5, jQuery, DataTables, dan Chart.js, hingga mengimplementasikan fitur ekspor laporan massal menggunakan Laravel Excel serta memastikan integrasi data antar-modul berjalan akurat..
 
 #### 4. Penjaminan Mutu (IT Quality Assurance) Sistem Retail
 - **Tech Stack:** Functional Testing, Test Case Documentation, Bug Reporting
